@@ -1,1 +1,102 @@
-{}
+{
+  "bat": {
+    "id": 134,
+    "url": "https://katalog.nks-hub.cz/en/entries/bat"
+  },
+  "biome": {
+    "id": 135,
+    "url": "https://katalog.nks-hub.cz/en/entries/biome"
+  },
+  "bruno": {
+    "id": 136,
+    "url": "https://katalog.nks-hub.cz/en/entries/bruno"
+  },
+  "cloudflared": {
+    "id": 18,
+    "url": "https://katalog.nks-hub.cz/en/entries/cloudflared"
+  },
+  "dbeaver": {
+    "id": 137,
+    "url": "https://katalog.nks-hub.cz/en/entries/dbeaver"
+  },
+  "delta": {
+    "id": 138,
+    "url": "https://katalog.nks-hub.cz/en/entries/delta"
+  },
+  "fd": {
+    "id": 139,
+    "url": "https://katalog.nks-hub.cz/en/entries/fd"
+  },
+  "fzf": {
+    "id": 140,
+    "url": "https://katalog.nks-hub.cz/en/entries/fzf"
+  },
+  "github-cli": {
+    "id": 141,
+    "url": "https://katalog.nks-hub.cz/en/entries/github-cli"
+  },
+  "hurl": {
+    "id": 142,
+    "url": "https://katalog.nks-hub.cz/en/entries/hurl"
+  },
+  "jq": {
+    "id": 143,
+    "url": "https://katalog.nks-hub.cz/en/entries/jq"
+  },
+  "lazydocker": {
+    "id": 144,
+    "url": "https://katalog.nks-hub.cz/en/entries/lazydocker"
+  },
+  "lazygit": {
+    "id": 145,
+    "url": "https://katalog.nks-hub.cz/en/entries/lazygit"
+  },
+  "mailpit": {
+    "id": 27,
+    "url": "https://katalog.nks-hub.cz/en/entries/mailpit"
+  },
+  "mitmproxy": {
+    "id": 146,
+    "url": "https://katalog.nks-hub.cz/en/entries/mitmproxy"
+  },
+  "ngrok": {
+    "id": 31,
+    "url": "https://katalog.nks-hub.cz/en/entries/ngrok"
+  },
+  "nks-webdev-console": {
+    "id": 8,
+    "url": "https://katalog.nks-hub.cz/cs/polozky/nks-webdev-console"
+  },
+  "pgcli": {
+    "id": 147,
+    "url": "https://katalog.nks-hub.cz/en/entries/pgcli"
+  },
+  "podman": {
+    "id": 148,
+    "url": "https://katalog.nks-hub.cz/en/entries/podman"
+  },
+  "prettier": {
+    "id": 149,
+    "url": "https://katalog.nks-hub.cz/en/entries/prettier"
+  },
+  "remotecmd": {
+    "id": 150,
+    "url": "https://katalog.nks-hub.cz/en/entries/remotecmd"
+  },
+  "ripgrep": {
+    "id": 151,
+    "url": "https://katalog.nks-hub.cz/en/entries/ripgrep"
+  },
+  "ruff": {
+    "id": 152,
+    "url": "https://katalog.nks-hub.cz/en/entries/ruff"
+  },
+  "shellcheck": {
+    "id": 153,
+    "url": "https://katalog.nks-hub.cz/en/entries/shellcheck"
+  },
+  "textida": {
+    "id": 9,
+    "url": "https://katalog.nks-hub.cz/cs/polozky/textida"
+  }
+}
