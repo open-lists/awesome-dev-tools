@@ -1,0 +1,20 @@
+{
+  "name": "lazygit",
+  "url": "https://github.com/jesseduffield/lazygit",
+  "repository": "https://github.com/jesseduffield/lazygit",
+  "description": "Terminal UI for Git that handles staging individual lines, interactive rebases, stashes and worktrees with keyboard shortcuts.",
+  "kind": "software",
+  "section": "git",
+  "tags": [
+    "git",
+    "tui",
+    "terminal"
+  ],
+  "license": "MIT",
+  "platforms": [
+    "windows",
+    "macos",
+    "linux",
+    "cli"
+  ]
+}

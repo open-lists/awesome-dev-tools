@@ -1,0 +1,20 @@
+{
+  "name": "Ruff",
+  "url": "https://docs.astral.sh/ruff/",
+  "repository": "https://github.com/astral-sh/ruff",
+  "description": "Python linter and code formatter written in Rust that covers rules from Flake8, isort and pyupgrade and formats like Black.",
+  "kind": "software",
+  "section": "formatting-linting",
+  "tags": [
+    "linter",
+    "formatter",
+    "python"
+  ],
+  "license": "MIT",
+  "platforms": [
+    "windows",
+    "macos",
+    "linux",
+    "cli"
+  ]
+}

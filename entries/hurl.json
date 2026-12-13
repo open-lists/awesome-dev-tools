@@ -1,0 +1,21 @@
+{
+  "name": "Hurl",
+  "url": "https://hurl.dev",
+  "repository": "https://github.com/Orange-OpenSource/hurl",
+  "description": "Runs and tests HTTP requests written in a plain text format, with chained requests, captured values and assertions on responses.",
+  "kind": "software",
+  "section": "api-clients",
+  "tags": [
+    "api-client",
+    "http",
+    "testing",
+    "cli"
+  ],
+  "license": "Apache-2.0",
+  "platforms": [
+    "windows",
+    "macos",
+    "linux",
+    "cli"
+  ]
+}

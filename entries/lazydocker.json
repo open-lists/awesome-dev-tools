@@ -1,0 +1,20 @@
+{
+  "name": "lazydocker",
+  "url": "https://github.com/jesseduffield/lazydocker",
+  "repository": "https://github.com/jesseduffield/lazydocker",
+  "description": "Terminal UI for Docker and Docker Compose that shows containers, logs and resource usage and runs common actions with single keys.",
+  "kind": "software",
+  "section": "containers",
+  "tags": [
+    "containers",
+    "docker",
+    "tui"
+  ],
+  "license": "MIT",
+  "platforms": [
+    "windows",
+    "macos",
+    "linux",
+    "cli"
+  ]
+}

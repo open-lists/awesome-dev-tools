@@ -1,0 +1,49 @@
+{
+  "title": "Awesome Dev Tools",
+  "tagline": "Developer tools that work across languages: command line, Git, API clients, databases, containers, tunnels, linters and debugging aids.",
+  "scope": "Tools a developer runs on their own machine or in CI and that are not tied to one framework: command-line utilities, Git tools, API clients, database clients, container tools, local environments and tunnels, formatters, linters and debugging aids. Open-source and proprietary tools are both accepted when the licence is stated. Not included: libraries and SDKs, frameworks, full IDEs, hosting platforms and projects without a commit in the last 18 months.",
+  "requiresOpenSource": false,
+  "catalogCategory": "cat_development",
+  "sections": [
+    {
+      "id": "command-line",
+      "title": "Command line",
+      "description": "Search, filter and view files and data in the terminal."
+    },
+    {
+      "id": "git",
+      "title": "Git",
+      "description": "Terminal interfaces, diff viewers and command-line clients for Git and code hosting."
+    },
+    {
+      "id": "api-clients",
+      "title": "API clients",
+      "description": "Send, script and test HTTP requests."
+    },
+    {
+      "id": "databases",
+      "title": "Databases",
+      "description": "Graphical and terminal clients for querying databases."
+    },
+    {
+      "id": "containers",
+      "title": "Containers",
+      "description": "Build, run and inspect containers."
+    },
+    {
+      "id": "local-environments",
+      "title": "Local environments and tunnels",
+      "description": "Local server stacks, tunnels and relays that reach machines behind NAT."
+    },
+    {
+      "id": "formatting-linting",
+      "title": "Formatting and linting",
+      "description": "Formatters and static analysers that keep code consistent."
+    },
+    {
+      "id": "debugging-observability",
+      "title": "Debugging and observability",
+      "description": "Inspect traffic, mail, logs and large data files while developing."
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "name": "ngrok",
+  "url": "https://ngrok.com",
+  "description": "Hosted tunnelling service that gives a local server a public HTTPS address and lets you inspect and replay the incoming requests.",
+  "kind": "service",
+  "section": "local-environments",
+  "tags": [
+    "tunnel",
+    "networking"
+  ],
+  "license": "proprietary",
+  "platforms": [
+    "windows",
+    "macos",
+    "linux",
+    "cli"
+  ]
+}

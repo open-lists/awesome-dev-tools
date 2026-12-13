@@ -1,0 +1,20 @@
+{
+  "name": "Biome",
+  "url": "https://biomejs.dev",
+  "repository": "https://github.com/biomejs/biome",
+  "description": "Formatter and linter for JavaScript, TypeScript, JSX, JSON and CSS in one binary with a single configuration file.",
+  "kind": "software",
+  "section": "formatting-linting",
+  "tags": [
+    "formatter",
+    "linter",
+    "javascript"
+  ],
+  "license": "Apache-2.0",
+  "platforms": [
+    "windows",
+    "macos",
+    "linux",
+    "cli"
+  ]
+}

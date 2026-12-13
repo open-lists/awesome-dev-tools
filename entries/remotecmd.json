@@ -1,0 +1,20 @@
+{
+  "name": "RemoteCmd",
+  "url": "https://nks-hub.cz/reference/repo-remote-cmd",
+  "repository": "https://github.com/nks-hub/remote-cmd",
+  "description": "Relay for running commands and moving files on machines behind NAT or firewalls from scripts and AI agents, with a built-in MCP server.",
+  "kind": "software",
+  "section": "local-environments",
+  "tags": [
+    "remote-access",
+    "automation",
+    "mcp"
+  ],
+  "license": "MIT",
+  "platforms": [
+    "windows",
+    "macos",
+    "linux",
+    "self-hosted"
+  ]
+}

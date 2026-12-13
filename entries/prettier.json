@@ -1,0 +1,20 @@
+{
+  "name": "Prettier",
+  "url": "https://prettier.io",
+  "repository": "https://github.com/prettier/prettier",
+  "description": "Opinionated code formatter for JavaScript, TypeScript, CSS, HTML, JSON, Markdown and YAML that reprints code in one consistent style.",
+  "kind": "software",
+  "section": "formatting-linting",
+  "tags": [
+    "formatter",
+    "javascript",
+    "cli"
+  ],
+  "license": "MIT",
+  "platforms": [
+    "windows",
+    "macos",
+    "linux",
+    "cli"
+  ]
+}

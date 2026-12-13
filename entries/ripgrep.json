@@ -1,0 +1,19 @@
+{
+  "name": "ripgrep",
+  "url": "https://github.com/BurntSushi/ripgrep",
+  "repository": "https://github.com/BurntSushi/ripgrep",
+  "description": "Recursively searches directories for a regex pattern while respecting gitignore rules and skipping hidden and binary files.",
+  "kind": "software",
+  "section": "command-line",
+  "tags": [
+    "cli",
+    "search"
+  ],
+  "license": "Unlicense",
+  "platforms": [
+    "windows",
+    "macos",
+    "linux",
+    "cli"
+  ]
+}

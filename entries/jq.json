@@ -1,0 +1,19 @@
+{
+  "name": "jq",
+  "url": "https://jqlang.org",
+  "repository": "https://github.com/jqlang/jq",
+  "description": "Command-line JSON processor for slicing, filtering and transforming structured data with a small expression language.",
+  "kind": "software",
+  "section": "command-line",
+  "tags": [
+    "cli",
+    "json"
+  ],
+  "license": "MIT",
+  "platforms": [
+    "windows",
+    "macos",
+    "linux",
+    "cli"
+  ]
+}

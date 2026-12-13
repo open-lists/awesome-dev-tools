@@ -1,0 +1,20 @@
+{
+  "name": "cloudflared",
+  "url": "https://developers.cloudflare.com/cloudflare-one/networks/connectors/cloudflare-tunnel/",
+  "repository": "https://github.com/cloudflare/cloudflared",
+  "description": "Cloudflare Tunnel client that exposes a local service on a public hostname through an outbound connection, without opening inbound ports.",
+  "kind": "software",
+  "section": "local-environments",
+  "tags": [
+    "tunnel",
+    "networking",
+    "cli"
+  ],
+  "license": "Apache-2.0",
+  "platforms": [
+    "windows",
+    "macos",
+    "linux",
+    "cli"
+  ]
+}

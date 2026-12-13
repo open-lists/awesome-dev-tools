@@ -1,0 +1,20 @@
+{
+  "name": "bat",
+  "url": "https://github.com/sharkdp/bat",
+  "repository": "https://github.com/sharkdp/bat",
+  "description": "Prints files in the terminal with syntax highlighting, line numbers, Git change markers and automatic paging.",
+  "kind": "software",
+  "section": "command-line",
+  "tags": [
+    "cli",
+    "files",
+    "terminal"
+  ],
+  "license": "Apache-2.0",
+  "platforms": [
+    "windows",
+    "macos",
+    "linux",
+    "cli"
+  ]
+}

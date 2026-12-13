@@ -1,0 +1,20 @@
+{
+  "name": "fd",
+  "url": "https://github.com/sharkdp/fd",
+  "repository": "https://github.com/sharkdp/fd",
+  "description": "Finds files and directories by name with regex or glob patterns, ignoring hidden and gitignored paths unless told otherwise.",
+  "kind": "software",
+  "section": "command-line",
+  "tags": [
+    "cli",
+    "search",
+    "files"
+  ],
+  "license": "Apache-2.0",
+  "platforms": [
+    "windows",
+    "macos",
+    "linux",
+    "cli"
+  ]
+}

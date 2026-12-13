@@ -1,0 +1,20 @@
+{
+  "name": "ShellCheck",
+  "url": "https://www.shellcheck.net",
+  "repository": "https://github.com/koalaman/shellcheck",
+  "description": "Static analysis tool that finds bugs, quoting mistakes and portability problems in sh and bash scripts.",
+  "kind": "software",
+  "section": "formatting-linting",
+  "tags": [
+    "linter",
+    "shell",
+    "cli"
+  ],
+  "license": "GPL-3.0",
+  "platforms": [
+    "windows",
+    "macos",
+    "linux",
+    "cli"
+  ]
+}

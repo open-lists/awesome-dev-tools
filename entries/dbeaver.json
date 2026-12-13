@@ -1,0 +1,18 @@
+{
+  "name": "DBeaver",
+  "url": "https://dbeaver.io",
+  "repository": "https://github.com/dbeaver/dbeaver",
+  "description": "Desktop database client with an SQL editor, data browser and ER diagrams for PostgreSQL, MySQL, SQLite and other JDBC databases.",
+  "kind": "software",
+  "section": "databases",
+  "tags": [
+    "database",
+    "sql"
+  ],
+  "license": "Apache-2.0",
+  "platforms": [
+    "windows",
+    "macos",
+    "linux"
+  ]
+}

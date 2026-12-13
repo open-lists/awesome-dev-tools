@@ -1,0 +1,19 @@
+{
+  "name": "Textida",
+  "url": "https://textida.nks-hub.cz/",
+  "repository": "https://github.com/nks-hub/textida",
+  "description": "Text and hex editor that opens files larger than RAM by reading them in pages, with tree and table views for JSON, XML and YAML.",
+  "kind": "software",
+  "section": "debugging-observability",
+  "tags": [
+    "text-editor",
+    "logging",
+    "json"
+  ],
+  "license": "MIT",
+  "platforms": [
+    "windows",
+    "macos",
+    "linux"
+  ]
+}

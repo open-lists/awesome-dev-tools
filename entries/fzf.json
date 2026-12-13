@@ -1,0 +1,20 @@
+{
+  "name": "fzf",
+  "url": "https://junegunn.github.io/fzf/",
+  "repository": "https://github.com/junegunn/fzf",
+  "description": "Interactive fuzzy finder that filters any list from standard input, such as files, command history, processes or Git branches.",
+  "kind": "software",
+  "section": "command-line",
+  "tags": [
+    "cli",
+    "search",
+    "terminal"
+  ],
+  "license": "MIT",
+  "platforms": [
+    "windows",
+    "macos",
+    "linux",
+    "cli"
+  ]
+}

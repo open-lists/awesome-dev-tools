@@ -1,0 +1,20 @@
+{
+  "name": "Podman",
+  "url": "https://podman.io",
+  "repository": "https://github.com/podman-container-tools/podman",
+  "description": "Daemonless engine for building and running OCI containers and pods, with rootless mode and a Docker-compatible command line.",
+  "kind": "software",
+  "section": "containers",
+  "tags": [
+    "containers",
+    "docker",
+    "cli"
+  ],
+  "license": "Apache-2.0",
+  "platforms": [
+    "windows",
+    "macos",
+    "linux",
+    "cli"
+  ]
+}
