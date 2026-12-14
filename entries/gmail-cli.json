@@ -1,0 +1,19 @@
+{
+  "name": "gmail-cli",
+  "url": "https://nks-hub.cz/reference/repo-gmail-cli",
+  "repository": "https://github.com/nks-hub/gmail-cli",
+  "description": "Command-line client for Gmail and Google Calendar that reads, searches, sends and organizes mail, with JSON output for scripts and a standalone binary.",
+  "kind": "software",
+  "section": "command-line",
+  "tags": [
+    "cli",
+    "email",
+    "calendar"
+  ],
+  "license": "MIT",
+  "platforms": [
+    "windows",
+    "macos",
+    "linux"
+  ]
+}
