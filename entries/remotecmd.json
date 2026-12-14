@@ -17,5 +17,11 @@
     "macos",
     "linux",
     "self-hosted"
+  ],
+  "images": [
+    {
+      "file": "api.webp",
+      "alt": "PowerShell that lists the connected clients and runs a command on one of them through the HTTP API"
+    }
   ]
 }

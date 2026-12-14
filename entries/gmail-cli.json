@@ -18,5 +18,11 @@
     "macos",
     "linux",
     "cli"
+  ],
+  "images": [
+    {
+      "file": "help.webp",
+      "alt": "Terminal with the options and commands of gmail-cli"
+    }
   ]
 }
