@@ -5,6 +5,9 @@
   "description": "Official GitHub command-line tool for working with pull requests, issues, releases, Actions runs and the API from the terminal.",
   "kind": "software",
   "section": "git",
+  "alsoIn": [
+    "cat_development_cli"
+  ],
   "tags": [
     "git",
     "github",

@@ -5,6 +5,9 @@
   "description": "Interactive TLS-capable proxy for intercepting, inspecting, modifying and replaying HTTP/1, HTTP/2 and WebSocket traffic.",
   "kind": "software",
   "section": "debugging-observability",
+  "alsoIn": [
+    "cat_networking"
+  ],
   "tags": [
     "proxy",
     "http",

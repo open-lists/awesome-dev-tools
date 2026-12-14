@@ -5,6 +5,9 @@
   "description": "Runs and tests HTTP requests written in a plain text format, with chained requests, captured values and assertions on responses.",
   "kind": "software",
   "section": "api-clients",
+  "alsoIn": [
+    "cat_development_testing"
+  ],
   "tags": [
     "http-client",
     "testing",

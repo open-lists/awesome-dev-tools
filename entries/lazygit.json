@@ -5,6 +5,9 @@
   "description": "Terminal UI for Git that handles staging individual lines, interactive rebases, stashes and worktrees with keyboard shortcuts.",
   "kind": "software",
   "section": "git",
+  "alsoIn": [
+    "cat_development_cli"
+  ],
   "tags": [
     "git",
     "tui"

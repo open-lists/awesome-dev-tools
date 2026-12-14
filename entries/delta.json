@@ -5,6 +5,9 @@
   "description": "Pager for git diff, grep and blame output with syntax highlighting, word-level changes and a side-by-side view.",
   "kind": "software",
   "section": "git",
+  "alsoIn": [
+    "cat_development_cli"
+  ],
   "tags": [
     "git",
     "diff",

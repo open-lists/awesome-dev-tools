@@ -5,6 +5,9 @@
   "description": "Interactive PostgreSQL command-line client with context-aware auto-completion and syntax highlighting.",
   "kind": "software",
   "section": "databases",
+  "alsoIn": [
+    "cat_development_cli"
+  ],
   "tags": [
     "database-client",
     "postgresql",

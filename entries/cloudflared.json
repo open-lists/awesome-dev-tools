@@ -5,6 +5,9 @@
   "description": "Cloudflare Tunnel client that exposes a local service on a public hostname through an outbound connection, without opening inbound ports.",
   "kind": "software",
   "section": "tunnels-remote-access",
+  "alsoIn": [
+    "cat_development_local"
+  ],
   "tags": [
     "tunnel",
     "cloudflare",

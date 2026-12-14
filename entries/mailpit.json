@@ -5,6 +5,9 @@
   "description": "Local SMTP server that catches outgoing mail from your application and shows it in a web UI with an API for automated tests.",
   "kind": "software",
   "section": "debugging-observability",
+  "alsoIn": [
+    "cat_development_local"
+  ],
   "tags": [
     "email",
     "smtp",

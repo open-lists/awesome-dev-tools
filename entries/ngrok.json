@@ -4,6 +4,9 @@
   "description": "Hosted tunnelling service that gives a local server a public HTTPS address and lets you inspect and replay the incoming requests.",
   "kind": "service",
   "section": "tunnels-remote-access",
+  "alsoIn": [
+    "cat_development_local"
+  ],
   "tags": [
     "tunnel",
     "http",
