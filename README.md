@@ -2,7 +2,7 @@
 
 > Developer tools that work across languages: command line, Git, API clients, databases, containers, tunnels, linters and debugging aids.
 
-![Entries](https://img.shields.io/badge/entries-25-blue) [![License: CC0-1.0](https://img.shields.io/badge/license-CC0--1.0-lightgrey)](LICENSE)
+![Entries](https://img.shields.io/badge/entries-26-blue) [![License: CC0-1.0](https://img.shields.io/badge/license-CC0--1.0-lightgrey)](LICENSE)
 
 Tools a developer runs on their own machine or in CI and that are not tied to one framework: command-line utilities, Git tools, API clients, database clients, container tools, local environments and tunnels, formatters, linters and debugging aids. Open-source and proprietary tools are both accepted when the licence is stated. Not included: libraries and SDKs, frameworks, full IDEs, hosting platforms and projects without a commit in the last 18 months.
 
@@ -26,6 +26,7 @@ Search, filter and view files and data in the terminal.
 - [bat](https://katalog.nks-hub.cz/en/entries/bat) - Prints files in the terminal with syntax highlighting, line numbers, Git change markers and automatic paging. · [repo](https://github.com/sharkdp/bat) ![stars](https://img.shields.io/github/stars/sharkdp/bat?style=flat)
 - [fd](https://katalog.nks-hub.cz/en/entries/fd) - Finds files and directories by name with regex or glob patterns, ignoring hidden and gitignored paths unless told otherwise. · [repo](https://github.com/sharkdp/fd) ![stars](https://img.shields.io/github/stars/sharkdp/fd?style=flat)
 - [fzf](https://katalog.nks-hub.cz/en/entries/fzf) - Interactive fuzzy finder that filters any list from standard input, such as files, command history, processes or Git branches. · [web](https://junegunn.github.io/fzf/) · [repo](https://github.com/junegunn/fzf) ![stars](https://img.shields.io/github/stars/junegunn/fzf?style=flat)
+- [gmail-cli](https://katalog.nks-hub.cz/en/entries/gmail-cli) - Command-line client for Gmail and Google Calendar that reads, searches, sends and organizes mail, with JSON output for scripts and a standalone binary. · [web](https://nks-hub.cz/reference/repo-gmail-cli) · [repo](https://github.com/nks-hub/gmail-cli) ![stars](https://img.shields.io/github/stars/nks-hub/gmail-cli?style=flat)
 - [jq](https://katalog.nks-hub.cz/en/entries/jq) - Command-line JSON processor for slicing, filtering and transforming structured data with a small expression language. · [web](https://jqlang.org) · [repo](https://github.com/jqlang/jq) ![stars](https://img.shields.io/github/stars/jqlang/jq?style=flat)
 - [ripgrep](https://katalog.nks-hub.cz/en/entries/ripgrep) - Recursively searches directories for a regex pattern while respecting gitignore rules and skipping hidden and binary files. · [repo](https://github.com/BurntSushi/ripgrep) ![stars](https://img.shields.io/github/stars/BurntSushi/ripgrep?style=flat)
 
