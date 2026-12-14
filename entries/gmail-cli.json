@@ -22,7 +22,11 @@
   "images": [
     {
       "file": "help.webp",
-      "alt": "Terminal with the options and commands of gmail-cli"
+      "alt": {
+        "en": "Terminal with the options and commands of gmail-cli",
+        "cs": "Terminál s přepínači a příkazy nástroje gmail-cli",
+        "sk": "Terminál s prepínačmi a príkazmi nástroja gmail-cli"
+      }
     }
   ]
 }

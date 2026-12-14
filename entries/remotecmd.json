@@ -21,7 +21,11 @@
   "images": [
     {
       "file": "api.webp",
-      "alt": "PowerShell that lists the connected clients and runs a command on one of them through the HTTP API"
+      "alt": {
+        "en": "PowerShell that lists the connected clients and runs a command on one of them through the HTTP API",
+        "cs": "PowerShell, který přes HTTP API vypíše připojené klienty a na jednom z nich spustí příkaz",
+        "sk": "PowerShell, ktorý cez HTTP API vypíše pripojených klientov a na jednom z nich spustí príkaz"
+      }
     }
   ]
 }
