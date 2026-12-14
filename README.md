@@ -13,7 +13,8 @@ Tools a developer runs on their own machine or in CI and that are not tied to on
 - [API clients](#api-clients)
 - [Databases](#databases)
 - [Containers](#containers)
-- [Local environments and tunnels](#local-environments-and-tunnels)
+- [Local environments](#local-environments)
+- [Tunnels and remote access](#tunnels-and-remote-access)
 - [Formatting and linting](#formatting-and-linting)
 - [Debugging and observability](#debugging-and-observability)
 - [Contributing](#contributing)
@@ -59,13 +60,18 @@ Build, run and inspect containers.
 - [lazydocker](https://katalog.nks-hub.cz/en/entries/lazydocker) - Terminal UI for Docker and Docker Compose that shows containers, logs and resource usage and runs common actions with single keys. · [repo](https://github.com/jesseduffield/lazydocker) ![stars](https://img.shields.io/github/stars/jesseduffield/lazydocker?style=flat)
 - [Podman](https://katalog.nks-hub.cz/en/entries/podman) - Daemonless engine for building and running OCI containers and pods, with rootless mode and a Docker-compatible command line. · [web](https://podman.io) · [repo](https://github.com/podman-container-tools/podman) ![stars](https://img.shields.io/github/stars/podman-container-tools/podman?style=flat)
 
-## Local environments and tunnels
+## Local environments
 
-Local server stacks, tunnels and relays that reach machines behind NAT.
+Server stacks that run on the developer machine. Awesome Local Dev covers them in depth.
+
+- [NKS WebDev Console](https://katalog.nks-hub.cz/cs/polozky/nks-webdev-console) - Local web development environment that manages Apache, PHP, MySQL or MariaDB, SSL certificates, Redis and Cloudflare tunnels for local domains. · [web](https://nks-hub.cz/reference/repo-webdev-console) · [repo](https://github.com/nks-hub/webdev-console) ![stars](https://img.shields.io/github/stars/nks-hub/webdev-console?style=flat)
+
+## Tunnels and remote access
+
+Tunnels and relays that reach a local port or a machine behind NAT.
 
 - [cloudflared](https://katalog.nks-hub.cz/en/entries/cloudflared) - Cloudflare Tunnel client that exposes a local service on a public hostname through an outbound connection, without opening inbound ports. · [web](https://developers.cloudflare.com/cloudflare-one/networks/connectors/cloudflare-tunnel/) · [repo](https://github.com/cloudflare/cloudflared) ![stars](https://img.shields.io/github/stars/cloudflare/cloudflared?style=flat)
 - [ngrok](https://katalog.nks-hub.cz/en/entries/ngrok) - Hosted tunnelling service that gives a local server a public HTTPS address and lets you inspect and replay the incoming requests. · [web](https://ngrok.com)
-- [NKS WebDev Console](https://katalog.nks-hub.cz/cs/polozky/nks-webdev-console) - Local web development environment that manages Apache, PHP, MySQL or MariaDB, SSL certificates, Redis and Cloudflare tunnels for local domains. · [web](https://nks-hub.cz/reference/repo-webdev-console) · [repo](https://github.com/nks-hub/webdev-console) ![stars](https://img.shields.io/github/stars/nks-hub/webdev-console?style=flat)
 - [RemoteCmd](https://katalog.nks-hub.cz/en/entries/remotecmd) - Relay for running commands and moving files on machines behind NAT or firewalls from scripts and AI agents, with a built-in MCP server. · [web](https://nks-hub.cz/reference/repo-remote-cmd) · [repo](https://github.com/nks-hub/remote-cmd) ![stars](https://img.shields.io/github/stars/nks-hub/remote-cmd?style=flat)
 
 ## Formatting and linting
@@ -94,4 +100,4 @@ Every entry is also published in the [NKS Hub catalog](https://katalog.nks-hub.c
 
 ## License
 
-[CC0 1.0 Universal](LICENSE). The list data is dedicated to the public domain.
+[CC0 1.0 Universal](LICENSE). The list data is dedicated to the public domain. The icons in `icons/` belong to their projects; CC0 does not cover them.
