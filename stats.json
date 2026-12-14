@@ -1,0 +1,102 @@
+{
+  "bat": {
+    "stars": 61825,
+    "archived": false
+  },
+  "biome": {
+    "stars": 26397,
+    "archived": false
+  },
+  "bruno": {
+    "stars": 48881,
+    "archived": false
+  },
+  "cloudflared": {
+    "stars": 17039,
+    "archived": false
+  },
+  "dbeaver": {
+    "stars": 52699,
+    "archived": false
+  },
+  "delta": {
+    "stars": 33075,
+    "archived": false
+  },
+  "fd": {
+    "stars": 45414,
+    "archived": false
+  },
+  "fzf": {
+    "stars": 84928,
+    "archived": false
+  },
+  "github-cli": {
+    "stars": 47588,
+    "archived": false
+  },
+  "gmail-cli": {
+    "stars": 2,
+    "archived": false
+  },
+  "hurl": {
+    "stars": 19489,
+    "archived": false
+  },
+  "jq": {
+    "stars": 36612,
+    "archived": false
+  },
+  "lazydocker": {
+    "stars": 53611,
+    "archived": false
+  },
+  "lazygit": {
+    "stars": 84454,
+    "archived": false
+  },
+  "mailpit": {
+    "stars": 11197,
+    "archived": false
+  },
+  "mitmproxy": {
+    "stars": 47636,
+    "archived": false
+  },
+  "nks-webdev-console": {
+    "stars": 3,
+    "archived": false
+  },
+  "pgcli": {
+    "stars": 13466,
+    "archived": false
+  },
+  "podman": {
+    "stars": 33515,
+    "archived": false
+  },
+  "prettier": {
+    "stars": 52808,
+    "archived": false
+  },
+  "remotecmd": {
+    "stars": 0,
+    "archived": false
+  },
+  "ripgrep": {
+    "stars": 71021,
+    "archived": false
+  },
+  "ruff": {
+    "stars": 51928,
+    "archived": false
+  },
+  "shellcheck": {
+    "stars": 40456,
+    "archived": false
+  },
+  "textida": {
+    "stars": 36,
+    "archived": false
+  }
+}

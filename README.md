@@ -1,4 +1,4 @@
-# Awesome Dev Tools
+# Awesome Dev Tools [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
 > Developer tools that work across languages: command line, Git, API clients, databases, containers, tunnels, linters and debugging aids.
 
@@ -17,8 +17,6 @@ Tools a developer runs on their own machine or in CI and that are not tied to on
 - [Tunnels and remote access](#tunnels-and-remote-access)
 - [Formatting and linting](#formatting-and-linting)
 - [Debugging and observability](#debugging-and-observability)
-- [Contributing](#contributing)
-- [License](#license)
 
 ## Command line
 
@@ -98,6 +96,4 @@ This README is generated after every merge, so changes made to it by hand are ov
 
 Every entry is also published in the [NKS Hub catalog](https://katalog.nks-hub.cz), and each project name above links to its catalog page.
 
-## License
-
-[CC0 1.0 Universal](LICENSE). The list data is dedicated to the public domain. The icons in `icons/` belong to their projects; CC0 does not cover them.
+The list data is dedicated to the public domain under CC0 1.0. Icons and images belong to their projects; CC0 does not cover them.
