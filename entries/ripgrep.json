@@ -6,8 +6,8 @@
   "kind": "software",
   "section": "command-line",
   "tags": [
-    "cli",
-    "search"
+    "search",
+    "regex"
   ],
   "license": "Unlicense",
   "platforms": [

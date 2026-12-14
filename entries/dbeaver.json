@@ -6,8 +6,10 @@
   "kind": "software",
   "section": "databases",
   "tags": [
-    "database",
-    "sql"
+    "database-client",
+    "sql",
+    "mysql",
+    "postgresql"
   ],
   "license": "Apache-2.0",
   "platforms": [

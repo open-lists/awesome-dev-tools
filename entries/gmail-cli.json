@@ -6,14 +6,17 @@
   "kind": "software",
   "section": "command-line",
   "tags": [
-    "cli",
     "email",
-    "calendar"
+    "calendar",
+    "json",
+    "automation",
+    "czech"
   ],
   "license": "MIT",
   "platforms": [
     "windows",
     "macos",
-    "linux"
+    "linux",
+    "cli"
   ]
 }

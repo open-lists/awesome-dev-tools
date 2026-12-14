@@ -6,9 +6,10 @@
   "kind": "software",
   "section": "api-clients",
   "tags": [
-    "api-client",
-    "http",
-    "testing"
+    "http-client",
+    "testing",
+    "graphql",
+    "openapi"
   ],
   "license": "MIT",
   "platforms": [

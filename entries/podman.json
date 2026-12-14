@@ -6,9 +6,8 @@
   "kind": "software",
   "section": "containers",
   "tags": [
-    "containers",
     "docker",
-    "cli"
+    "kubernetes"
   ],
   "license": "Apache-2.0",
   "platforms": [

@@ -8,7 +8,10 @@
   "tags": [
     "formatter",
     "javascript",
-    "cli"
+    "typescript",
+    "css",
+    "json",
+    "markdown"
   ],
   "license": "MIT",
   "platforms": [

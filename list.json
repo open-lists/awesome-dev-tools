@@ -8,42 +8,56 @@
     {
       "id": "command-line",
       "title": "Command line",
-      "description": "Search, filter and view files and data in the terminal."
+      "description": "Search, filter and view files and data in the terminal.",
+      "catalogCategory": "cat_development_cli"
     },
     {
       "id": "git",
       "title": "Git",
-      "description": "Terminal interfaces, diff viewers and command-line clients for Git and code hosting."
+      "description": "Terminal interfaces, diff viewers and command-line clients for Git and code hosting.",
+      "catalogCategory": "cat_development_delivery"
     },
     {
       "id": "api-clients",
       "title": "API clients",
-      "description": "Send, script and test HTTP requests."
+      "description": "Send, script and test HTTP requests.",
+      "catalogCategory": "cat_development_api"
     },
     {
       "id": "databases",
       "title": "Databases",
-      "description": "Graphical and terminal clients for querying databases."
+      "description": "Graphical and terminal clients for querying databases.",
+      "catalogCategory": "cat_development_databases"
     },
     {
       "id": "containers",
       "title": "Containers",
-      "description": "Build, run and inspect containers."
+      "description": "Build, run and inspect containers.",
+      "catalogCategory": "cat_development_containers"
     },
     {
       "id": "local-environments",
-      "title": "Local environments and tunnels",
-      "description": "Local server stacks, tunnels and relays that reach machines behind NAT."
+      "title": "Local environments",
+      "description": "Server stacks that run on the developer machine. Awesome Local Dev covers them in depth.",
+      "catalogCategory": "cat_development_local"
+    },
+    {
+      "id": "tunnels-remote-access",
+      "title": "Tunnels and remote access",
+      "description": "Tunnels and relays that reach a local port or a machine behind NAT.",
+      "catalogCategory": "cat_networking"
     },
     {
       "id": "formatting-linting",
       "title": "Formatting and linting",
-      "description": "Formatters and static analysers that keep code consistent."
+      "description": "Formatters and static analysers that keep code consistent.",
+      "catalogCategory": "cat_development_quality"
     },
     {
       "id": "debugging-observability",
       "title": "Debugging and observability",
-      "description": "Inspect traffic, mail, logs and large data files while developing."
+      "description": "Inspect traffic, mail, logs and large data files while developing.",
+      "catalogCategory": "cat_development_testing"
     }
   ]
 }

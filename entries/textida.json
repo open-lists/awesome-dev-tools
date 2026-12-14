@@ -5,10 +5,14 @@
   "description": "Text and hex editor that opens files larger than RAM by reading them in pages, with tree and table views for JSON, XML and YAML.",
   "kind": "software",
   "section": "debugging-observability",
+  "catalogCategory": "cat_productivity_notes",
   "tags": [
     "text-editor",
     "logging",
-    "json"
+    "json",
+    "markdown",
+    "mcp",
+    "czech"
   ],
   "license": "MIT",
   "platforms": [

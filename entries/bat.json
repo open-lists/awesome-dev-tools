@@ -6,9 +6,9 @@
   "kind": "software",
   "section": "command-line",
   "tags": [
-    "cli",
+    "syntax-highlighting",
     "files",
-    "terminal"
+    "git"
   ],
   "license": "Apache-2.0",
   "platforms": [

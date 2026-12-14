@@ -6,9 +6,10 @@
   "kind": "software",
   "section": "databases",
   "tags": [
-    "database",
+    "database-client",
     "postgresql",
-    "cli"
+    "sql",
+    "syntax-highlighting"
   ],
   "license": "BSD-3-Clause",
   "platforms": [

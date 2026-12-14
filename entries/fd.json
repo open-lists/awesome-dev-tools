@@ -6,9 +6,9 @@
   "kind": "software",
   "section": "command-line",
   "tags": [
-    "cli",
     "search",
-    "files"
+    "files",
+    "regex"
   ],
   "license": "Apache-2.0",
   "platforms": [

@@ -4,11 +4,11 @@
   "repository": "https://github.com/cloudflare/cloudflared",
   "description": "Cloudflare Tunnel client that exposes a local service on a public hostname through an outbound connection, without opening inbound ports.",
   "kind": "software",
-  "section": "local-environments",
+  "section": "tunnels-remote-access",
   "tags": [
     "tunnel",
-    "networking",
-    "cli"
+    "cloudflare",
+    "proxy"
   ],
   "license": "Apache-2.0",
   "platforms": [

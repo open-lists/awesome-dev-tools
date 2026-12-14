@@ -6,9 +6,8 @@
   "kind": "software",
   "section": "command-line",
   "tags": [
-    "cli",
     "search",
-    "terminal"
+    "shell"
   ],
   "license": "MIT",
   "platforms": [

@@ -7,8 +7,8 @@
   "section": "formatting-linting",
   "tags": [
     "linter",
-    "shell",
-    "cli"
+    "static-analysis",
+    "shell"
   ],
   "license": "GPL-3.0",
   "platforms": [

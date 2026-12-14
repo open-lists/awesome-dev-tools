@@ -6,8 +6,8 @@
   "kind": "software",
   "section": "command-line",
   "tags": [
-    "cli",
-    "json"
+    "json",
+    "shell"
   ],
   "license": "MIT",
   "platforms": [

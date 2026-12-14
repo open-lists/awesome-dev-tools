@@ -3,10 +3,12 @@
   "url": "https://ngrok.com",
   "description": "Hosted tunnelling service that gives a local server a public HTTPS address and lets you inspect and replay the incoming requests.",
   "kind": "service",
-  "section": "local-environments",
+  "section": "tunnels-remote-access",
   "tags": [
     "tunnel",
-    "networking"
+    "http",
+    "tls",
+    "debugging"
   ],
   "license": "proprietary",
   "platforms": [

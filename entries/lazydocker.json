@@ -6,9 +6,9 @@
   "kind": "software",
   "section": "containers",
   "tags": [
-    "containers",
     "docker",
-    "tui"
+    "tui",
+    "logging"
   ],
   "license": "MIT",
   "platforms": [

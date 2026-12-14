@@ -7,8 +7,7 @@
   "section": "git",
   "tags": [
     "git",
-    "tui",
-    "terminal"
+    "tui"
   ],
   "license": "MIT",
   "platforms": [

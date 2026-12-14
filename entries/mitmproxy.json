@@ -8,6 +8,8 @@
   "tags": [
     "proxy",
     "http",
+    "tls",
+    "security",
     "debugging"
   ],
   "license": "MIT",

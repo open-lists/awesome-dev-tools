@@ -8,7 +8,8 @@
   "tags": [
     "git",
     "github",
-    "cli"
+    "ci-cd",
+    "issue-tracking"
   ],
   "license": "MIT",
   "platforms": [

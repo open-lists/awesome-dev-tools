@@ -8,7 +8,8 @@
   "tags": [
     "linter",
     "formatter",
-    "python"
+    "python",
+    "static-analysis"
   ],
   "license": "MIT",
   "platforms": [

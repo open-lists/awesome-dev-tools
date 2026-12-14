@@ -7,8 +7,8 @@
   "section": "debugging-observability",
   "tags": [
     "email",
-    "testing",
-    "local-development"
+    "smtp",
+    "testing"
   ],
   "license": "MIT",
   "platforms": [
