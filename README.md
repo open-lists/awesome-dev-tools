@@ -64,7 +64,7 @@ Build, run and inspect containers.
 
 Server stacks that run on the developer machine. Awesome Local Dev covers them in depth.
 
-- [NKS WebDev Console](https://katalog.nks-hub.cz/cs/polozky/nks-webdev-console) - Local web development environment that manages Apache, PHP, MySQL or MariaDB, SSL certificates, Redis and Cloudflare tunnels for local domains. · [web](https://nks-hub.cz/reference/repo-webdev-console) · [repo](https://github.com/nks-hub/webdev-console) ![stars](https://img.shields.io/github/stars/nks-hub/webdev-console?style=flat)
+- [NKS WebDev Console](https://katalog.nks-hub.cz/en/entries/nks-webdev-console) - Local web development environment that manages Apache, PHP, MySQL or MariaDB, SSL certificates, Redis and Cloudflare tunnels for local domains. · [web](https://nks-hub.cz/reference/repo-webdev-console) · [repo](https://github.com/nks-hub/webdev-console) ![stars](https://img.shields.io/github/stars/nks-hub/webdev-console?style=flat)
 
 ## Tunnels and remote access
 
@@ -89,7 +89,7 @@ Inspect traffic, mail, logs and large data files while developing.
 
 - [Mailpit](https://katalog.nks-hub.cz/en/entries/mailpit) - Local SMTP server that catches outgoing mail from your application and shows it in a web UI with an API for automated tests. · [web](https://mailpit.axllent.org) · [repo](https://github.com/axllent/mailpit) ![stars](https://img.shields.io/github/stars/axllent/mailpit?style=flat)
 - [mitmproxy](https://katalog.nks-hub.cz/en/entries/mitmproxy) - Interactive TLS-capable proxy for intercepting, inspecting, modifying and replaying HTTP/1, HTTP/2 and WebSocket traffic. · [web](https://mitmproxy.org) · [repo](https://github.com/mitmproxy/mitmproxy) ![stars](https://img.shields.io/github/stars/mitmproxy/mitmproxy?style=flat)
-- [Textida](https://katalog.nks-hub.cz/cs/polozky/textida) - Text and hex editor that opens files larger than RAM by reading them in pages, with tree and table views for JSON, XML and YAML. · [web](https://textida.nks-hub.cz/) · [repo](https://github.com/nks-hub/textida) ![stars](https://img.shields.io/github/stars/nks-hub/textida?style=flat)
+- [Textida](https://katalog.nks-hub.cz/en/entries/textida) - Text and hex editor that opens files larger than RAM by reading them in pages, with tree and table views for JSON, XML and YAML. · [web](https://textida.nks-hub.cz/) · [repo](https://github.com/nks-hub/textida) ![stars](https://img.shields.io/github/stars/nks-hub/textida?style=flat)
 
 ## Contributing
 
