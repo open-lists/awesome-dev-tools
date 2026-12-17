@@ -1,0 +1,23 @@
+{
+  "name": "hyperfine",
+  "url": "https://github.com/sharkdp/hyperfine",
+  "repository": "https://github.com/sharkdp/hyperfine",
+  "description": "Benchmarks shell commands by running them repeatedly, with warmup runs, outlier detection and export of the results to CSV, JSON or Markdown.",
+  "kind": "software",
+  "section": "command-line",
+  "alsoIn": [
+    "cat_development_testing"
+  ],
+  "tags": [
+    "performance",
+    "benchmarking",
+    "shell"
+  ],
+  "license": "Apache-2.0",
+  "platforms": [
+    "windows",
+    "macos",
+    "linux",
+    "cli"
+  ]
+}

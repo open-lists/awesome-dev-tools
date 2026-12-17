@@ -1,0 +1,20 @@
+{
+  "name": "xh",
+  "url": "https://github.com/ducaale/xh",
+  "repository": "https://github.com/ducaale/xh",
+  "description": "Sends HTTP requests from the terminal with the request syntax of HTTPie and serializes data items as JSON, form fields or multipart bodies.",
+  "kind": "software",
+  "section": "api-clients",
+  "tags": [
+    "http-client",
+    "http",
+    "json"
+  ],
+  "license": "MIT",
+  "platforms": [
+    "windows",
+    "macos",
+    "linux",
+    "cli"
+  ]
+}
