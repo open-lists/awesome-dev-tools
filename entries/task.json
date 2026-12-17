@@ -1,0 +1,20 @@
+{
+  "name": "Task",
+  "url": "https://taskfile.dev/",
+  "repository": "https://github.com/go-task/task",
+  "description": "Task runner and build tool that reads tasks from a YAML Taskfile and skips a task when the checksums of its declared source files have not changed.",
+  "kind": "software",
+  "section": "command-line",
+  "tags": [
+    "task-runner",
+    "build-tool",
+    "automation"
+  ],
+  "license": "MIT",
+  "platforms": [
+    "windows",
+    "macos",
+    "linux",
+    "cli"
+  ]
+}
