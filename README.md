@@ -2,7 +2,7 @@
 
 > Developer tools that work across languages: command line, Git, API clients, databases, containers, tunnels, linters and debugging aids.
 
-![Entries](https://img.shields.io/badge/entries-26-blue) [![License: CC0-1.0](https://img.shields.io/badge/license-CC0--1.0-lightgrey)](LICENSE)
+![Entries](https://img.shields.io/badge/entries-30-blue) [![License: CC0-1.0](https://img.shields.io/badge/license-CC0--1.0-lightgrey)](LICENSE)
 
 Tools a developer runs on their own machine or in CI and that are not tied to one framework: command-line utilities, Git tools, API clients, database clients, container tools, local environments and tunnels, formatters, linters and debugging aids. Open-source and proprietary tools are both accepted when the licence is stated. Not included: libraries and SDKs, frameworks, full IDEs, hosting platforms and projects without a commit in the last 18 months.
 
@@ -26,8 +26,11 @@ Search, filter and view files and data in the terminal.
 - [fd](https://katalog.nks-hub.cz/en/entries/fd) - Finds files and directories by name with regex or glob patterns, ignoring hidden and gitignored paths unless told otherwise. · [repo](https://github.com/sharkdp/fd) ![stars](https://img.shields.io/github/stars/sharkdp/fd?style=flat)
 - [fzf](https://katalog.nks-hub.cz/en/entries/fzf) - Interactive fuzzy finder that filters any list from standard input, such as files, command history, processes or Git branches. · [web](https://junegunn.github.io/fzf/) · [repo](https://github.com/junegunn/fzf) ![stars](https://img.shields.io/github/stars/junegunn/fzf?style=flat)
 - [gmail-cli](https://katalog.nks-hub.cz/en/entries/gmail-cli) - Command-line client for Gmail and Google Calendar that reads, searches, sends and organizes mail, with JSON output for scripts and a standalone binary. · [web](https://nks-hub.cz/reference/repo-gmail-cli) · [repo](https://github.com/nks-hub/gmail-cli) ![stars](https://img.shields.io/github/stars/nks-hub/gmail-cli?style=flat)
+- [hyperfine](https://katalog.nks-hub.cz/en/entries/hyperfine) - Benchmarks shell commands by running them repeatedly, with warmup runs, outlier detection and export of the results to CSV, JSON or Markdown. · [repo](https://github.com/sharkdp/hyperfine) ![stars](https://img.shields.io/github/stars/sharkdp/hyperfine?style=flat)
 - [jq](https://katalog.nks-hub.cz/en/entries/jq) - Command-line JSON processor for slicing, filtering and transforming structured data with a small expression language. · [web](https://jqlang.org) · [repo](https://github.com/jqlang/jq) ![stars](https://img.shields.io/github/stars/jqlang/jq?style=flat)
+- [just](https://katalog.nks-hub.cz/en/entries/just) - Command runner that keeps project commands as recipes in a justfile and runs them by name with arguments, without the file tracking of a build system. · [web](https://just.systems/) · [repo](https://github.com/casey/just) ![stars](https://img.shields.io/github/stars/casey/just?style=flat)
 - [ripgrep](https://katalog.nks-hub.cz/en/entries/ripgrep) - Recursively searches directories for a regex pattern while respecting gitignore rules and skipping hidden and binary files. · [repo](https://github.com/BurntSushi/ripgrep) ![stars](https://img.shields.io/github/stars/BurntSushi/ripgrep?style=flat)
+- [Task](https://katalog.nks-hub.cz/en/entries/task) - Task runner and build tool that reads tasks from a YAML Taskfile and skips a task when the checksums of its declared source files have not changed. · [web](https://taskfile.dev/) · [repo](https://github.com/go-task/task) ![stars](https://img.shields.io/github/stars/go-task/task?style=flat)
 
 ## Git
 
@@ -43,6 +46,7 @@ Send, script and test HTTP requests.
 
 - [Bruno](https://katalog.nks-hub.cz/en/entries/bruno) - Offline API client that stores request collections as plain text files in your repository, so they can be versioned with Git. · [web](https://www.usebruno.com/) · [repo](https://github.com/usebruno/bruno) ![stars](https://img.shields.io/github/stars/usebruno/bruno?style=flat)
 - [Hurl](https://katalog.nks-hub.cz/en/entries/hurl) - Runs and tests HTTP requests written in a plain text format, with chained requests, captured values and assertions on responses. · [web](https://hurl.dev) · [repo](https://github.com/Orange-OpenSource/hurl) ![stars](https://img.shields.io/github/stars/Orange-OpenSource/hurl?style=flat)
+- [xh](https://katalog.nks-hub.cz/en/entries/xh) - Sends HTTP requests from the terminal with the request syntax of HTTPie and serializes data items as JSON, form fields or multipart bodies. · [repo](https://github.com/ducaale/xh) ![stars](https://img.shields.io/github/stars/ducaale/xh?style=flat)
 
 ## Databases
 

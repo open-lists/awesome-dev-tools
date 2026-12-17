@@ -43,9 +43,17 @@
     "id": 142,
     "url": "https://katalog.nks-hub.cz/en/entries/hurl"
   },
+  "hyperfine": {
+    "id": 215,
+    "url": "https://katalog.nks-hub.cz/en/entries/hyperfine"
+  },
   "jq": {
     "id": 143,
     "url": "https://katalog.nks-hub.cz/en/entries/jq"
+  },
+  "just": {
+    "id": 216,
+    "url": "https://katalog.nks-hub.cz/en/entries/just"
   },
   "lazydocker": {
     "id": 144,
@@ -99,8 +107,16 @@
     "id": 153,
     "url": "https://katalog.nks-hub.cz/en/entries/shellcheck"
   },
+  "task": {
+    "id": 217,
+    "url": "https://katalog.nks-hub.cz/en/entries/task"
+  },
   "textida": {
     "id": 9,
     "url": "https://katalog.nks-hub.cz/en/entries/textida"
+  },
+  "xh": {
+    "id": 218,
+    "url": "https://katalog.nks-hub.cz/en/entries/xh"
   }
 }
