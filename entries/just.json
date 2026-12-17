@@ -1,0 +1,20 @@
+{
+  "name": "just",
+  "url": "https://just.systems/",
+  "repository": "https://github.com/casey/just",
+  "description": "Command runner that keeps project commands as recipes in a justfile and runs them by name with arguments, without the file tracking of a build system.",
+  "kind": "software",
+  "section": "command-line",
+  "tags": [
+    "task-runner",
+    "automation",
+    "shell"
+  ],
+  "license": "CC0-1.0",
+  "platforms": [
+    "windows",
+    "macos",
+    "linux",
+    "cli"
+  ]
+}
