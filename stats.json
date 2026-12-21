@@ -1,38 +1,38 @@
 {
   "bat": {
-    "stars": 61825,
+    "stars": 61911,
     "archived": false
   },
   "biome": {
-    "stars": 26397,
+    "stars": 26442,
     "archived": false
   },
   "bruno": {
-    "stars": 48881,
+    "stars": 48944,
     "archived": false
   },
   "cloudflared": {
-    "stars": 17039,
+    "stars": 17061,
     "archived": false
   },
   "dbeaver": {
-    "stars": 52699,
+    "stars": 52776,
     "archived": false
   },
   "delta": {
-    "stars": 33075,
+    "stars": 33105,
     "archived": false
   },
   "fd": {
-    "stars": 45414,
+    "stars": 45484,
     "archived": false
   },
   "fzf": {
-    "stars": 84928,
+    "stars": 85010,
     "archived": false
   },
   "github-cli": {
-    "stars": 47588,
+    "stars": 47676,
     "archived": false
   },
   "gmail-cli": {
@@ -40,43 +40,51 @@
     "archived": false
   },
   "hurl": {
-    "stars": 19489,
+    "stars": 19474,
+    "archived": false
+  },
+  "hyperfine": {
+    "stars": 29538,
     "archived": false
   },
   "jq": {
-    "stars": 36612,
+    "stars": 36628,
+    "archived": false
+  },
+  "just": {
+    "stars": 37166,
     "archived": false
   },
   "lazydocker": {
-    "stars": 53611,
+    "stars": 53634,
     "archived": false
   },
   "lazygit": {
-    "stars": 84454,
+    "stars": 84588,
     "archived": false
   },
   "mailpit": {
-    "stars": 11197,
+    "stars": 11247,
     "archived": false
   },
   "mitmproxy": {
-    "stars": 47636,
+    "stars": 47800,
     "archived": false
   },
   "nks-webdev-console": {
-    "stars": 3,
+    "stars": 4,
     "archived": false
   },
   "pgcli": {
-    "stars": 13466,
+    "stars": 13463,
     "archived": false
   },
   "podman": {
-    "stars": 33515,
+    "stars": 33553,
     "archived": false
   },
   "prettier": {
-    "stars": 52808,
+    "stars": 52828,
     "archived": false
   },
   "remotecmd": {
@@ -84,19 +92,27 @@
     "archived": false
   },
   "ripgrep": {
-    "stars": 71021,
+    "stars": 71211,
     "archived": false
   },
   "ruff": {
-    "stars": 51928,
+    "stars": 52103,
     "archived": false
   },
   "shellcheck": {
-    "stars": 40456,
+    "stars": 40517,
+    "archived": false
+  },
+  "task": {
+    "stars": 16486,
     "archived": false
   },
   "textida": {
-    "stars": 36,
+    "stars": 39,
+    "archived": false
+  },
+  "xh": {
+    "stars": 8324,
     "archived": false
   }
 }
